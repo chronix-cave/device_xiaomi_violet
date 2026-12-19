@@ -1,4 +1,7 @@
 # Audio
+ro.vendor.audio.sdk.fluencetype=fluence
+vendor.audio.feature.compr_voip.enable=true
+vendor.voice.path.for.pcm.voip=true
 aaudio.hw_burst_min_usec=2000
 aaudio.mmap_exclusive_policy=2
 aaudio.mmap_policy=1
@@ -243,3 +246,6 @@ wifi.aware.interface=wifi-aware0
 
 # Zygote
 zygote.critical_window.minute=10
+
+# Fingerprint
+persist.vendor.fingerprint.type=rear
